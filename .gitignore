@@ -1,0 +1,13 @@
+/gitcontext
+/dist/
+*.exe
+*.test
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+# default output files
+gitcontext.md
+gitcontext.xml
+gitcontext.json
