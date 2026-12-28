@@ -266,6 +266,8 @@ func Language(p string) string {
 		return "dockerfile"
 	case "makefile", "gnumakefile":
 		return "makefile"
+	case "go.mod", "go.work":
+		return "go"
 	}
 	if strings.HasPrefix(base, "dockerfile.") {
 		return "dockerfile"
